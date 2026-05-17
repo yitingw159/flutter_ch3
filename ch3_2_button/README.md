@@ -16,3 +16,20 @@
 ## 运行方式
 
 flutter run
+
+## 实验结果
+
+### 3.2.1 ElevatedButton 漂浮按钮
+![3.2.1](images/3_2_1.png)
+
+### 3.2.2 TextButton 文本按钮
+![3.2.2](images/3_2_2.png)
+
+### 3.2.3 OutlinedButton 边框按钮
+![3.2.3](images/3_2_3.png)
+
+### 3.2.4 IconButton 图标按钮
+![3.2.4](images/3_2_4.png)
+
+### 3.2.5 带图标按钮
+![3.2.5](images/3_2_5.png)

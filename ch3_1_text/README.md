@@ -16,3 +16,20 @@
 ## 运行方式
 
 flutter run
+
+## 实验结果
+
+### 3.1.1 Text 基本用法
+![3.1.1](images/3_1_1.png)
+
+### 3.1.2 TextStyle 样式
+![3.1.2](images/3_1_2.png)
+
+### 3.1.3 TextSpan 富文本
+![3.1.3](images/3_1_3.png)
+
+### 3.1.4 DefaultTextStyle 样式继承
+![3.1.4](images/3_1_4.png)
+
+### 3.1.5 字体配置
+![3.1.5](images/3_1_5.png)
